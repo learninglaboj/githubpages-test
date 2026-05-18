@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# Source CSVs — not needed for the deployed site (data is inlined in HTML
+# and the rebuild script reads from data/*.json). Kept locally only.
+wpp2024_abbreviated_countries_only.csv
+wpp2024_population_country.csv
